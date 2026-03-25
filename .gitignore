@@ -1,0 +1,68 @@
+# v0 sandbox internal files
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+.snowflake/
+.v0-trash/
+.vercel/
+next.user-config.*
+
+# Environment variables
+.env*.local
+
+# Common ignores
+node_modules
+.next/
+.DS_Store
+
+# dotenv environment files
+.env
+.env.*
+
+# pnpm and Yarn
+.pnpm-store
+.pnp.*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Log files
+npm-debug.log*
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# VSCode and JetBrains IDEs
+.vscode/
+.idea/
+
+# Mac system files
+.AppleDouble
+.LSOverride
+
+# Build output
+dist/
+build/
+
+# Misc
+*.log
+*.tsbuildinfo
+*.tgz
+*.swp
+*.swo
+*.bak
+*.tmp
+*.temp
+*.patch
+*.orig
+*.rej
+*.sublime-workspace
+*.sublime-project
+*.code-workspace
+*.local
+*.env
+*.env.*
+!.env.example
